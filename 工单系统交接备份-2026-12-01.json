@@ -1,0 +1,27 @@
+{
+  "_说明": "工单系统云端数据备份 2026-12-01（交接用）。恢复时把 data 内容写回 wo_records 对应 type 即可。",
+  "备份时间": "2026-12-01 10:31",
+  "profiles": [
+    {"id": "2110589030734237696", "name": "用户(赵宇)", "role": "管理员", "账号": "18911428795"},
+    {"id": "2112003169285308416", "name": "吴新林", "role": "工艺员", "账号": "18920931388"},
+    {"id": "2110626113771274240", "name": "13683575565", "role": "业务", "账号": "13683575565"},
+    {"id": "2110943713139101696", "name": "邓宏伟", "role": "业务", "账号": "未知"},
+    {"id": "2114912485847867392", "name": "张浩", "role": "审核", "账号": "未知"},
+    {"id": "2117442984713658368", "name": "用户", "role": "业务", "账号": "未知"},
+    {"id": "2117452121916833792", "name": "用户", "role": "业务", "账号": "未知"},
+    {"id": "2117460614455492608", "name": "用户", "role": "财务", "账号": "未知"}
+  ],
+  "wo_records": [
+    {"id": "LYmw8ywsbskbxjt", "type": "layout", "data": {"binding": "无线胶钉", "customer": "", "date": "2026-11-09", "doneBy": "吴新林", "doneTime": "2026/11/9 16:02:44", "id": "LYmw8ywsbskbxjt", "materials": [{"brand": "", "cat": "内文", "color": "单黑", "cut": "", "gram": "80克纸", "pages": "324", "spec": "710*1000"}, {"brand": "", "cat": "封面", "color": "", "cut": "", "gram": "", "pages": "", "spec": ""}], "owner": "2112003169285308416", "owner_name": "吴新林", "productName": "汉语篇章主位信息与习得研究 /", "qty": "", "remark": "内文全开32P印刷10贴，4P全开拼8套1贴，封面先打数码样，不拼版", "salesman": "", "size": "", "status": "完成", "totalPages": "324", "type": "layout"}},
+    {"id": "POmw03xboqao82f", "type": "purchase", "data": {"applicant": "用户", "arrivedBy": "", "arrivedTime": "", "date": "2026-11-03", "expectDate": "", "id": "POmw03xboqao82f", "items": [{"name": "", "price": "", "qty": "", "spec": "", "unit": ""}], "owner": "2117452121916833792", "owner_name": "用户", "payStatus": "", "poNo": "", "remark": "", "status": "采购中", "supplier": "", "type": "purchase"}},
+    {"id": "QTmvswwol3ixtdj", "type": "quote", "data": {"binding": "", "customer": "", "date": "2026-10-29", "deliveryDays": "", "discount": "222", "fees": {"bindCost": "", "designFee": "", "dieCutFee": "", "filmCost": "", "glueFee": "", "hotCost": "", "mgmtFee": "", "otherFee": "", "packCost": "", "paperCover": "", "paperOther": "", "paperText": "", "plateFee": "", "printCover": "", "printOther": "", "printText": "", "proofFee": "", "spotFee": ""}, "finalPrice": "0.00", "id": "QTmvswwol3ixtdj", "owner": "2110589030734237696", "owner_name": "赵宇", "productName": "", "qty": "", "quoteKind": "书本", "quoteNo": "BJ261029001", "relatedOrder": "2222", "remark": "", "salesman": "赵宇", "spec": "", "status": "待审核", "total": "0.00", "type": "quote", "validUntil": ""}},
+    {"id": "RGmw04s8voz589g", "type": "regno", "data": {"date": "2026-11-03", "id": "RGmw04s8voz589g", "owner": "2110589030734237696", "owner_name": "用户", "regNo": "202611001", "remark": "文化艺术", "seq": 1, "status": "已登记", "type": "regno", "usedContractNo": "", "usedFor": "", "usedOrderId": ""}},
+    {"id": "SHmw041olewmn0q", "type": "shipment", "data": {"address": "", "carrier": "", "contractNo": "", "customer": "", "id": "SHmw041olewmn0q", "owner": "2117452121916833792", "owner_name": "用户", "packages": "", "phone": "", "productName": "", "qty": "", "receiver": "", "remark": "", "shipBy": "", "shipDate": "2026-11-03", "shipNo": "", "shipTime": "", "status": "待发货", "type": "shipment", "weight": ""}}
+  ],
+  "_重要账号信息": {
+    "管理员": "18911428795 / 密码123456",
+    "吴新林": "18920931388 / 密码123456（工艺员）",
+    "应用访问地址": "https://workorder-print.app.workbuddy.host/?sharecode=P4YD4ROC2R",
+    "applicationId": "wbapp_Tzoa6TUCOAeSIBNhNrZ84Y"
+  }
+}
